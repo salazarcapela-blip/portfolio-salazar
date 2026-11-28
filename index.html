@@ -8,20 +8,17 @@
 <meta property="og:title" content="salazar. | Produtor audiovisual">
 <meta property="og:description" content="Vídeo, fotografia, drone e gestão de redes em Jaraguá do Sul, Joinville, Pomerode e Blumenau.">
 <meta name="theme-color" content="#000000">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#000;--txt:#f2f2f2;--mut:#8f8f8f;--dim:#5c5c5c;--line:#1f1f1f;--ac:#3b82f6;--ac2:#60a5fa}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--txt);font-family:"Inter Tight","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--bg);color:var(--txt);font-family:"Helvetica Neue",Helvetica,Inter,Roboto,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 a:focus-visible,button:focus-visible{outline:3px solid var(--ac2);outline-offset:4px}
 .skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ac);color:#000;padding:10px 18px;font-weight:600}
 .skip:focus{top:16px}
 .px{padding-left:clamp(20px,4vw,64px);padding-right:clamp(20px,4vw,64px)}
-header{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.88);backdrop-filter:blur(10px)}
+header{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.94)}
 .nav{display:flex;align-items:center;justify-content:center;gap:clamp(20px,5vw,64px);height:96px;border-bottom:1px solid var(--line);max-width:760px;margin:0 auto}
 .logo{font-weight:800;font-size:28px;letter-spacing:-1.5px;line-height:1}
 .logo span{color:var(--ac)}
@@ -42,7 +39,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.88);backdrop-filt
 .logos:before,.logos:after{content:"";position:absolute;top:0;bottom:0;width:120px;z-index:2;pointer-events:none}
 .logos:before{left:0;background:linear-gradient(90deg,#000,transparent)}
 .logos:after{right:0;background:linear-gradient(-90deg,#000,transparent)}
-.track{display:flex;align-items:center;gap:clamp(56px,7vw,110px);width:max-content;animation:mq 32s linear infinite;padding-right:clamp(56px,7vw,110px)}
+.track{display:flex;align-items:center;gap:clamp(56px,7vw,110px);width:max-content;animation:mq 32s linear infinite;will-change:transform;padding-right:clamp(56px,7vw,110px)}
 .logos:hover .track{animation-play-state:paused}
 @keyframes mq{to{transform:translateX(-50%)}}
 .brand{flex:none;color:#cfcfcf;opacity:.75;transition:.3s;white-space:nowrap;display:flex;align-items:center;height:44px}
@@ -100,6 +97,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 .wa{position:fixed;right:22px;bottom:22px;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.5);transition:.25s}
 .wa:hover{transform:scale(1.08)}
 .wa svg{width:28px;height:28px;fill:#fff}
+.about,.svc,.cta,footer{content-visibility:auto;contain-intrinsic-size:auto 800px}
 .rv{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media(max-width:860px){
