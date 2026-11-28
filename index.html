@@ -27,13 +27,13 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.94)}
 .nav ul a:hover{color:var(--txt)}
 .meta{display:flex;justify-content:space-between;gap:20px;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--mut);padding-top:56px;padding-bottom:14px;border-bottom:1px solid var(--line)}
 .hero{padding-top:clamp(64px,10vw,120px);padding-bottom:clamp(56px,8vw,96px)}
-.hero h1{text-transform:uppercase;line-height:.92;letter-spacing:-.04em;font-size:clamp(34px,6.2vw,100px)}
+.hero h1{text-transform:uppercase;line-height:.98;letter-spacing:-.04em;font-size:clamp(34px,6.2vw,100px)}
 .hero .l1{display:block;font-weight:200}
 .hero .l2{display:block;font-weight:800}
 .hero .lead{margin-top:clamp(24px,3vw,40px);font-size:clamp(17px,1.7vw,22px);font-weight:300;color:#c9c9c9;max-width:620px;line-height:1.5}
-.hero .l3{display:inline-flex;align-items:center;gap:.3em;margin-top:clamp(20px,3vw,36px);font-size:clamp(34px,5.5vw,84px);line-height:1;letter-spacing:-.04em;text-transform:uppercase;font-weight:800;color:var(--dim);transition:.3s}
+.hero .l3{display:inline-block;margin-top:clamp(20px,3vw,36px);font-size:clamp(34px,5.5vw,84px);line-height:1;letter-spacing:-.04em;text-transform:uppercase;font-weight:800;color:var(--dim);transition:.3s}
 .hero .l3:hover{color:var(--txt)}
-.hero .l3 svg{width:.5em;height:.5em;stroke:currentColor;stroke-width:2.2;fill:none;transition:.3s}
+.hero .l3 svg{display:inline-block;vertical-align:middle;margin-left:.15em;width:.5em;height:.5em;stroke:currentColor;stroke-width:2.2;fill:none;transition:.3s}
 .hero .l3:hover svg{transform:translateX(10px)}
 .hero .sub{display:inline-block;margin-top:22px;font-size:12px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;border-bottom:1px solid var(--txt);padding-bottom:3px}
 .logos{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:34px 0;position:relative}
@@ -86,9 +86,9 @@ h2 .bd{font-weight:800;display:block}
 .row:hover h3{color:var(--ac)}
 .row p{color:var(--mut);font-size:15px;font-weight:300;line-height:1.6}
 .cta{padding-top:clamp(88px,10vw,140px);padding-bottom:clamp(88px,10vw,140px);border-top:1px solid var(--line)}
-.cta a.go{display:inline-flex;align-items:center;gap:.3em;font-size:clamp(34px,5vw,72px);font-weight:800;text-transform:uppercase;letter-spacing:-.04em;color:var(--dim);margin-top:8px;transition:.3s}
+.cta a.go{display:inline-block;line-height:1.05;font-size:clamp(34px,5vw,72px);font-weight:800;text-transform:uppercase;letter-spacing:-.04em;color:var(--dim);margin-top:8px;transition:.3s}
 .cta a.go:hover{color:var(--ac)}
-.cta a.go svg{width:.5em;height:.5em;stroke:currentColor;stroke-width:2.2;fill:none}
+.cta a.go svg{display:inline-block;vertical-align:middle;margin-left:.15em;width:.5em;height:.5em;stroke:currentColor;stroke-width:2.2;fill:none}
 .contacts{display:flex;flex-wrap:wrap;gap:36px;margin-top:48px;font-size:12px;letter-spacing:2px;text-transform:uppercase}
 .contacts a{border-bottom:1px solid var(--dim);padding-bottom:3px}
 .contacts a:hover{border-color:var(--ac);color:var(--ac)}
@@ -98,10 +98,29 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 .wa{position:fixed;right:22px;bottom:22px;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.5);transition:.25s}
 .wa:hover{transform:scale(1.08)}
 .wa svg{width:28px;height:28px;fill:#fff}
-.about,.svc,.cta,footer{content-visibility:auto;contain-intrinsic-size:auto 800px}
 .rv{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media(max-width:860px){
+ .hero{padding-top:44px;padding-bottom:56px}
+ .hero h1{font-size:clamp(30px,9.4vw,56px);line-height:1.04;letter-spacing:-.03em}
+ .hero .l1{margin-bottom:.12em}
+ .hero .lead{font-size:17px}
+ .hero .l3{font-size:clamp(28px,8.4vw,52px);line-height:1.05}
+ .meta{padding-top:22px;padding-bottom:12px}
+ .meta span:first-child{display:none}
+ .nav ul a{letter-spacing:1.5px;font-size:11px}
+ .logos{padding:22px 0}
+ .brand{height:32px}
+ .b1,.b2{font-size:22px}.b3,.b5{font-size:17px}.b4,.b6{font-size:18px}
+ .logos:before,.logos:after{width:48px}
+ .t{min-height:62vw}
+ .s12{min-height:78vw}
+ .t .big,.s4 .big{font-size:clamp(26px,8vw,44px);letter-spacing:.12em}
+ h2{font-size:clamp(30px,9vw,48px);line-height:1}
+ .cta a.go{font-size:clamp(30px,9vw,48px)}
+ .contacts{gap:18px;flex-direction:column;align-items:flex-start}
+ footer{flex-direction:column}
+ .wa{width:52px;height:52px;right:16px;bottom:16px}
  .nav{height:auto;flex-direction:column;gap:14px;padding:18px 0}
  .meta{flex-direction:column;gap:6px}
  .s4,.s6{grid-column:span 12}
@@ -139,7 +158,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
   <span class="l2">Você já tem um negócio pra tocar.</span>
  </h1>
  <p class="lead">Eu cuido dos vídeos, das fotos e das redes da sua marca.</p>
- <a class="l3" href="https://wa.me/5547988564125?text=Ol%C3%A1%20Jeferson!%20Vim%20pelo%20site%20e%20quero%20contar%20minha%20ideia." target="_blank" rel="noopener">Me conta sua ideia <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+ <a class="l3" href="https://wa.me/5547988564125?text=Ol%C3%A1%20Jeferson!%20Vim%20pelo%20site%20e%20quero%20contar%20minha%20ideia." target="_blank" rel="noopener">Me conta sua <span style="white-space:nowrap">ideia<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
 </section>
 
 <!-- FAIXA DE LOGOS: para usar o logo oficial, troque o <span class="brand bX">Nome</span> por
@@ -202,7 +221,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 <section id="contato" class="cta px">
  <div class="lbl">Contato</div>
  <h2><span class="th">Tem um projeto?</span><span class="bd">Vamos filmar.</span></h2>
- <a class="go" href="https://wa.me/5547988564125?text=Ol%C3%A1%20Jeferson!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+ <a class="go" href="https://wa.me/5547988564125?text=Ol%C3%A1%20Jeferson!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir <span style="white-space:nowrap">orçamento<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
  <div class="contacts">
   <a href="https://wa.me/5547988564125" target="_blank" rel="noopener">WhatsApp (47) 98856-4125</a>
   <a href="mailto:salzarcapela@gmail.com">salzarcapela@gmail.com</a>
