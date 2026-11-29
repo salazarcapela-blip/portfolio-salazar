@@ -43,33 +43,20 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.94)}
 .track{display:flex;align-items:center;gap:clamp(56px,7vw,110px);width:max-content;animation:mq 32s linear infinite;will-change:transform;padding-right:clamp(56px,7vw,110px)}
 .logos:hover .track{animation-play-state:paused}
 @keyframes mq{to{transform:translateX(-50%)}}
-.brand{flex:none;color:#cfcfcf;opacity:.75;transition:.3s;white-space:nowrap;display:flex;align-items:center;height:44px}
+.brand{flex:none;color:#cfcfcf;transition:.3s;white-space:nowrap;display:flex;align-items:center;height:44px}
 .brand:hover{opacity:1;color:#fff}
-.brand img{height:100%;width:auto;filter:grayscale(1) brightness(2)}
-.b1{font-weight:800;font-size:30px;letter-spacing:-1px;text-transform:lowercase}
-.b2{font-weight:600;font-size:30px;letter-spacing:6px;text-transform:uppercase}
-.b3{font-weight:800;font-size:22px;letter-spacing:4px;text-transform:uppercase}
-.b4{font-weight:300;font-size:24px;letter-spacing:8px;text-transform:uppercase}
-.b5{font-weight:600;font-size:22px;letter-spacing:1px;font-style:italic}
-.b6{font-weight:200;font-size:26px;letter-spacing:3px;text-transform:uppercase}
+.brand img{height:32px;width:auto;opacity:.85}
+.brand img.sq{height:44px}
 .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;padding:6px}
-.t{position:relative;overflow:hidden;min-height:clamp(260px,34vw,520px);display:flex;align-items:flex-end;background:#0d0d0d}
-.t .media{position:absolute;inset:0;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.t:hover .media{transform:scale(1.05)}
-.t video,.t img{width:100%;height:100%;object-fit:cover;display:block}
-.t:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.7),transparent 45%)}
-.t .cap{position:relative;z-index:2;padding:clamp(20px,2.4vw,34px)}
-.t .cap b{display:block;font-size:15px;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
-.t .cap span{font-size:14px;font-weight:300;color:#d4d4d4}
-.t .big{position:absolute;z-index:1;inset:0;display:grid;place-items:center;font-size:clamp(34px,5vw,72px);font-weight:200;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.88);text-align:center;padding:20px;line-height:1.1}
-.s4{grid-column:span 4}
-.s4 .big{font-size:clamp(26px,3vw,50px);letter-spacing:.1em}.s6{grid-column:span 6}.s12{grid-column:span 12;min-height:clamp(320px,48vw,720px)}
-.g1 .media{background:radial-gradient(circle at 30% 40%,#1d3b70,transparent 55%),radial-gradient(circle at 80% 70%,#0b1a33,transparent 60%),#06080d}
-.g2 .media{background:radial-gradient(circle at 70% 30%,#3a3a3a,transparent 55%),#0b0b0b}
-.g3 .media{background:radial-gradient(circle at 50% 80%,#2b4a2b,transparent 55%),radial-gradient(circle at 20% 20%,#1a2b3a,transparent 50%),#070907}
-.g4 .media{background:radial-gradient(circle at 60% 40%,#4a3a2a,transparent 55%),#0b0907}
-.g5 .media{background:radial-gradient(circle at 30% 70%,#23324d,transparent 55%),#07080b}
-.g6 .media{background:radial-gradient(circle at 75% 25%,#2e2e2e,transparent 50%),radial-gradient(circle at 20% 80%,#152a4d,transparent 55%),#050505}
+.t{position:relative;overflow:hidden;margin:0;background:#0d0d0d}
+.t.h{aspect-ratio:16/9}.t.v{aspect-ratio:9/16}
+.t video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.t:hover video{transform:scale(1.04)}
+.t:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.65),transparent 40%);pointer-events:none}
+.t .cap{position:absolute;left:0;bottom:0;z-index:2;padding:clamp(16px,2vw,30px)}
+.t .cap b{display:block;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+.t .cap span{font-size:13px;font-weight:300;color:#d4d4d4}
+.s3{grid-column:span 3}.s6{grid-column:span 6}.s12{grid-column:span 12}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);padding-top:clamp(88px,10vw,140px);padding-bottom:clamp(88px,10vw,140px);border-bottom:1px solid var(--line)}
 .lbl{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--mut);margin-bottom:22px}
 h2{font-size:clamp(34px,5vw,72px);line-height:.95;letter-spacing:-.04em;text-transform:uppercase}
@@ -110,12 +97,8 @@ footer a{text-decoration:underline;text-underline-offset:3px}
  .meta span:first-child{display:none}
  .nav ul a{letter-spacing:1.5px;font-size:11px}
  .logos{padding:22px 0}
- .brand{height:32px}
- .b1,.b2{font-size:22px}.b3,.b5{font-size:17px}.b4,.b6{font-size:18px}
+ .brand img{height:24px}.brand img.sq{height:34px}
  .logos:before,.logos:after{width:48px}
- .t{min-height:62vw}
- .s12{min-height:78vw}
- .t .big,.s4 .big{font-size:clamp(26px,8vw,44px);letter-spacing:.12em}
  h2{font-size:clamp(30px,9vw,48px);line-height:1}
  .cta a.go{font-size:clamp(30px,9vw,48px)}
  .contacts{gap:18px;flex-direction:column;align-items:flex-start}
@@ -123,7 +106,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
  .wa{width:52px;height:52px;right:16px;bottom:16px}
  .nav{height:auto;flex-direction:column;gap:14px;padding:18px 0}
  .meta{flex-direction:column;gap:6px}
- .s4,.s6{grid-column:span 12}
+ .s3{grid-column:span 6}.s6{grid-column:span 12}
  .about{grid-template-columns:1fr}
  .row{grid-template-columns:36px 1fr;padding:16px 0}
 }
@@ -160,35 +143,48 @@ footer a{text-decoration:underline;text-underline-offset:3px}
  <a class="l3" href="https://wa.me/5547988564125?text=Ol%C3%A1%20Jeferson!%20Vim%20pelo%20site%20e%20quero%20contar%20minha%20ideia." target="_blank" rel="noopener">Me conta sua <span style="white-space:nowrap">ideia<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
 </section>
 
-<!-- FAIXA DE LOGOS: para usar o logo oficial, troque o <span class="brand bX">Nome</span> por
-     <span class="brand"><img src="/logos/nome.png" alt="Nome da marca"></span> (nas duas cópias) -->
+<!-- FAIXA DE LOGOS: logos brancos em /logos; a sequência se repete para o loop contínuo -->
 <section class="logos" aria-label="Marcas atendidas">
  <div class="track">
-  <span class="brand b1">malwee</span>
-  <span class="brand b2">vale</span>
-  <span class="brand b3">Construthor</span>
-  <span class="brand b4">Hunker</span>
-  <span class="brand b5">Michel Mueller</span>
-  <span class="brand b6">Malwee Kids</span>
-  <span class="brand b1" aria-hidden="true">malwee</span>
-  <span class="brand b2" aria-hidden="true">vale</span>
-  <span class="brand b3" aria-hidden="true">Construthor</span>
-  <span class="brand b4" aria-hidden="true">Hunker</span>
-  <span class="brand b5" aria-hidden="true">Michel Mueller</span>
-  <span class="brand b6" aria-hidden="true">Malwee Kids</span>
+  <span class="brand"><img src="/logos/malwee.png" alt="Malwee" width="166" height="32"></span>
+  <span class="brand"><img src="/logos/enfim.png" alt="Enfim" width="131" height="32"></span>
+  <span class="brand"><img src="/logos/garagemcar.png" alt="Garage Car" width="44" height="44" class="sq"></span>
+  <span class="brand"><img src="/logos/malwee.png" alt="" aria-hidden="true" width="166" height="32"></span>
+  <span class="brand"><img src="/logos/enfim.png" alt="" aria-hidden="true" width="131" height="32"></span>
+  <span class="brand"><img src="/logos/garagemcar.png" alt="" aria-hidden="true" width="44" height="44" class="sq"></span>
+  <span class="brand"><img src="/logos/malwee.png" alt="" aria-hidden="true" width="166" height="32"></span>
+  <span class="brand"><img src="/logos/enfim.png" alt="" aria-hidden="true" width="131" height="32"></span>
+  <span class="brand"><img src="/logos/garagemcar.png" alt="" aria-hidden="true" width="44" height="44" class="sq"></span>
+  <span class="brand"><img src="/logos/malwee.png" alt="" aria-hidden="true" width="166" height="32"></span>
+  <span class="brand"><img src="/logos/enfim.png" alt="" aria-hidden="true" width="131" height="32"></span>
+  <span class="brand"><img src="/logos/garagemcar.png" alt="" aria-hidden="true" width="44" height="44" class="sq"></span>
+  <span class="brand"><img src="/logos/malwee.png" alt="" aria-hidden="true" width="166" height="32"></span>
+  <span class="brand"><img src="/logos/enfim.png" alt="" aria-hidden="true" width="131" height="32"></span>
+  <span class="brand"><img src="/logos/garagemcar.png" alt="" aria-hidden="true" width="44" height="44" class="sq"></span>
+  <span class="brand"><img src="/logos/malwee.png" alt="" aria-hidden="true" width="166" height="32"></span>
+  <span class="brand"><img src="/logos/enfim.png" alt="" aria-hidden="true" width="131" height="32"></span>
+  <span class="brand"><img src="/logos/garagemcar.png" alt="" aria-hidden="true" width="44" height="44" class="sq"></span>
+  <span class="brand"><img src="/logos/malwee.png" alt="" aria-hidden="true" width="166" height="32"></span>
+  <span class="brand"><img src="/logos/enfim.png" alt="" aria-hidden="true" width="131" height="32"></span>
+  <span class="brand"><img src="/logos/garagemcar.png" alt="" aria-hidden="true" width="44" height="44" class="sq"></span>
+  <span class="brand"><img src="/logos/malwee.png" alt="" aria-hidden="true" width="166" height="32"></span>
+  <span class="brand"><img src="/logos/enfim.png" alt="" aria-hidden="true" width="131" height="32"></span>
+  <span class="brand"><img src="/logos/garagemcar.png" alt="" aria-hidden="true" width="44" height="44" class="sq"></span>
  </div>
 </section>
 
-<!-- MOSAICO: para colocar o vídeo real, troque <div class="media"></div> por
-     <div class="media"><video src="/videos/nome.mp4" autoplay muted loop playsinline aria-hidden="true"></video></div>
-     e apague o <div class="big"> do card, se houver -->
 <section id="trabalhos" class="grid" aria-label="Trabalhos">
- <a class="t s6 g1 rv" href="https://www.instagram.com/jefersonsalazar_/" target="_blank" rel="noopener"><div class="media"></div><div class="big" aria-hidden="true">malwee</div><div class="cap"><b>Grupo Malwee</b><span>Campanhas para 4 marcas</span></div></a>
- <a class="t s6 g2 rv" href="https://www.instagram.com/jefersonsalazar_/" target="_blank" rel="noopener"><div class="media"></div><div class="big" aria-hidden="true">Vale</div><div class="cap"><b>Vale</b><span>Fotografia de eventos da presidência</span></div></a>
- <a class="t s4 g3 rv" href="https://www.instagram.com/jefersonsalazar_/" target="_blank" rel="noopener"><div class="media"></div><div class="big" aria-hidden="true">Construthor</div><div class="cap"><b>Construthor</b><span>Reels e imagens aéreas</span></div></a>
- <a class="t s4 g4 rv" href="https://www.instagram.com/jefersonsalazar_/" target="_blank" rel="noopener"><div class="media"></div><div class="big" aria-hidden="true">Hunker</div><div class="cap"><b>Hunker Barbearia</b><span>Gestão de redes e fotografia</span></div></a>
- <a class="t s4 g5 rv" href="https://www.instagram.com/jefersonsalazar_/" target="_blank" rel="noopener"><div class="media"></div><div class="big" aria-hidden="true">Michel<br>Mueller</div><div class="cap"><b>Michel Mueller</b><span>Posicionamento e Reels</span></div></a>
- <a class="t s12 g6 rv" href="https://www.instagram.com/jefersonsalazar_/" target="_blank" rel="noopener"><div class="media"></div><div class="big" aria-hidden="true">Bordadeiras<br>de Serra Pelada</div><div class="cap"><b>Bordadeiras de Serra Pelada</b><span>Documentário exibido no cinema</span></div></a>
+ <figure class="t h s12 rv"><video class="vid" data-src="/videos/malwee-praia.mp4" poster="/videos/malwee-praia.jpg" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video><figcaption class="cap"><b>Malwee</b><span>Campanha institucional</span></figcaption></figure>
+ <figure class="t v s3 rv"><video class="vid" data-src="/videos/malwee-original.mp4" poster="/videos/malwee-original.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Malwee Original</b><span>Campanha de moda</span></figcaption></figure>
+ <figure class="t v s3 rv"><video class="vid" data-src="/videos/enfim-campo.mp4" poster="/videos/enfim-campo.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Enfim</b><span>Fashion film</span></figcaption></figure>
+ <figure class="t v s3 rv"><video class="vid" data-src="/videos/garage-tr4.mp4" poster="/videos/garage-tr4.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Garage Car</b><span>Reels automotivo</span></figcaption></figure>
+ <figure class="t v s3 rv"><video class="vid" data-src="/videos/malwee-costureira.mp4" poster="/videos/malwee-costureira.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Malwee</b><span>Dia da Costureira</span></figcaption></figure>
+ <figure class="t h s6 rv"><video class="vid" data-src="/videos/malwee-maes.mp4" poster="/videos/malwee-maes.jpg" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video><figcaption class="cap"><b>Malwee</b><span>Dia das Mães</span></figcaption></figure>
+ <figure class="t h s6 rv"><video class="vid" data-src="/videos/malwee-drone.mp4" poster="/videos/malwee-drone.jpg" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video><figcaption class="cap"><b>Grupo Malwee</b><span>Imagens aéreas com drone</span></figcaption></figure>
+ <figure class="t v s3 rv"><video class="vid" data-src="/videos/enfim-mirante.mp4" poster="/videos/enfim-mirante.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Enfim</b><span>Campanha</span></figcaption></figure>
+ <figure class="t v s3 rv"><video class="vid" data-src="/videos/garage-up.mp4" poster="/videos/garage-up.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Garage Car</b><span>Drone e Reels</span></figcaption></figure>
+ <figure class="t v s3 rv"><video class="vid" data-src="/videos/garage-haval.mp4" poster="/videos/garage-haval.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Garage Car</b><span>Detalhes</span></figcaption></figure>
+ <figure class="t v s3 rv"><video class="vid" data-src="/videos/garage-tiggo.mp4" poster="/videos/garage-tiggo.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Garage Car</b><span>Lançamento</span></figcaption></figure>
 </section>
 
 <section id="sobre" class="about px">
@@ -239,6 +235,8 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 document.getElementById('y').textContent=new Date().getFullYear();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*80+'ms';io.observe(el)});
+const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;const p=v.play();p&&p.catch(()=>{})}else v.pause()}),{rootMargin:'200px 0px'});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video.vid').forEach(v=>vo.observe(v));
 </script>
 </body>
 </html>
