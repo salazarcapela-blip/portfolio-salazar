@@ -26,12 +26,15 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.94)}
 .nav ul a{font-size:12px;font-weight:300;letter-spacing:2.5px;text-transform:uppercase;color:var(--mut);transition:.2s}
 .nav ul a:hover{color:var(--txt)}
 .meta{display:flex;justify-content:space-between;gap:20px;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--mut);padding-top:56px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-.hero{padding-top:clamp(64px,10vw,120px);padding-bottom:clamp(56px,8vw,96px)}
+.hero{position:relative;overflow:hidden;min-height:min(88vh,900px);display:flex;align-items:flex-end;padding-top:clamp(64px,10vw,120px);padding-bottom:clamp(56px,8vw,96px)}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hero .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.45) 55%,rgba(0,0,0,.55) 100%)}
+.hero .in{position:relative;z-index:2}
 .hero h1{text-transform:uppercase;line-height:.98;letter-spacing:-.04em;font-size:clamp(34px,6.2vw,100px)}
 .hero .l1{display:block;font-weight:200}
 .hero .l2{display:block;font-weight:800}
 .hero .lead{margin-top:clamp(24px,3vw,40px);font-size:clamp(17px,1.7vw,22px);font-weight:300;color:#c9c9c9;max-width:620px;line-height:1.5}
-.hero .l3{display:inline-block;margin-top:clamp(20px,3vw,36px);font-size:clamp(34px,5.5vw,84px);line-height:1;letter-spacing:-.04em;text-transform:uppercase;font-weight:800;color:var(--dim);transition:.3s}
+.hero .l3{display:inline-block;margin-top:clamp(20px,3vw,36px);font-size:clamp(34px,5.5vw,84px);line-height:1;letter-spacing:-.04em;text-transform:uppercase;font-weight:800;color:#bdbdbd;transition:.3s}
 .hero .l3:hover{color:var(--txt)}
 .hero .l3 svg{display:inline-block;vertical-align:middle;margin-left:.15em;width:.5em;height:.5em;stroke:currentColor;stroke-width:2.2;fill:none;transition:.3s}
 .hero .l3:hover svg{transform:translateX(10px)}
@@ -50,6 +53,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.94)}
 .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;padding:6px}
 .t{position:relative;overflow:hidden;margin:0;background:#0d0d0d}
 .t.h{aspect-ratio:16/9}.t.v{aspect-ratio:9/16}
+.t.fill{aspect-ratio:auto;min-height:100%}
 .t video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .t:hover video{transform:scale(1.04)}
 .t:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.65),transparent 40%);pointer-events:none}
@@ -88,7 +92,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 .rv{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media(max-width:860px){
- .hero{padding-top:44px;padding-bottom:56px}
+ .hero{padding-top:44px;padding-bottom:48px;min-height:78svh}
  .hero h1{font-size:clamp(30px,9.4vw,56px);line-height:1.04;letter-spacing:-.03em}
  .hero .l1{margin-bottom:.12em}
  .hero .lead{font-size:17px}
@@ -107,6 +111,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
  .nav{height:auto;flex-direction:column;gap:14px;padding:18px 0}
  .meta{flex-direction:column;gap:6px}
  .s3{grid-column:span 6}.s6{grid-column:span 12}
+ .t.fill{aspect-ratio:16/9;min-height:0}
  .about{grid-template-columns:1fr}
  .row{grid-template-columns:36px 1fr;padding:16px 0}
 }
@@ -135,12 +140,16 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 </div>
 
 <section class="hero px">
+ <video class="bg" src="/videos/capa.mp4" poster="/videos/capa.jpg" autoplay muted loop playsinline preload="auto" width="1280" height="548" aria-hidden="true"></video>
+ <div class="shade" aria-hidden="true"></div>
+ <div class="in">
  <h1>
   <span class="l1">Sua marca</span>
   <span class="l2">precisa aparecer.</span>
  </h1>
  <p class="lead">Eu cuido dos vídeos, das fotos e das redes.</p>
  <a class="l3" href="https://wa.me/5547988564125?text=Ol%C3%A1%20Jeferson!%20Vim%20pelo%20site%20e%20quero%20contar%20minha%20ideia." target="_blank" rel="noopener">Me conta sua <span style="white-space:nowrap">ideia<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+ </div>
 </section>
 
 <!-- FAIXA DE LOGOS: logos brancos em /logos; a sequência se repete para o loop contínuo -->
@@ -174,16 +183,13 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 </section>
 
 <section id="trabalhos" class="grid" aria-label="Trabalhos">
- <figure class="t h s12 rv"><video class="vid" data-src="/videos/malwee-praia.mp4" poster="/videos/malwee-praia.jpg" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video><figcaption class="cap"><b>Malwee</b><span>Campanha institucional</span></figcaption></figure>
+ <figure class="t h s12 rv"><video class="vid" data-src="/videos/malwee-pais.mp4" poster="/videos/malwee-pais.jpg" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video><figcaption class="cap"><b>Malwee</b><span>Campanha Dia dos Pais</span></figcaption></figure>
  <figure class="t v s3 rv"><video class="vid" data-src="/videos/malwee-original.mp4" poster="/videos/malwee-original.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Malwee Original</b><span>Campanha de moda</span></figcaption></figure>
- <figure class="t v s3 rv"><video class="vid" data-src="/videos/enfim-campo.mp4" poster="/videos/enfim-campo.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Enfim</b><span>Fashion film</span></figcaption></figure>
  <figure class="t v s3 rv"><video class="vid" data-src="/videos/garage-tr4.mp4" poster="/videos/garage-tr4.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Garage Car</b><span>Reels automotivo</span></figcaption></figure>
- <figure class="t v s3 rv"><video class="vid" data-src="/videos/malwee-costureira.mp4" poster="/videos/malwee-costureira.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Malwee</b><span>Dia da Costureira</span></figcaption></figure>
- <figure class="t h s6 rv"><video class="vid" data-src="/videos/malwee-maes.mp4" poster="/videos/malwee-maes.jpg" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video><figcaption class="cap"><b>Malwee</b><span>Dia das Mães</span></figcaption></figure>
- <figure class="t h s6 rv"><video class="vid" data-src="/videos/malwee-drone.mp4" poster="/videos/malwee-drone.jpg" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video><figcaption class="cap"><b>Grupo Malwee</b><span>Imagens aéreas com drone</span></figcaption></figure>
- <figure class="t v s3 rv"><video class="vid" data-src="/videos/enfim-mirante.mp4" poster="/videos/enfim-mirante.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Enfim</b><span>Campanha</span></figcaption></figure>
- <figure class="t v s3 rv"><video class="vid" data-src="/videos/garage-up.mp4" poster="/videos/garage-up.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Garage Car</b><span>Drone e Reels</span></figcaption></figure>
+ <figure class="t v s3 rv"><video class="vid" data-src="/videos/enfim-campo.mp4" poster="/videos/enfim-campo.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Enfim</b><span>Fashion film</span></figcaption></figure>
  <figure class="t v s3 rv"><video class="vid" data-src="/videos/garage-haval.mp4" poster="/videos/garage-haval.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Garage Car</b><span>Detalhes</span></figcaption></figure>
+ <figure class="t h s6 fill rv"><video class="vid" data-src="/videos/malwee-drone.mp4" poster="/videos/malwee-drone.jpg" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video><figcaption class="cap"><b>Grupo Malwee</b><span>Imagens aéreas com drone</span></figcaption></figure>
+ <figure class="t v s3 rv"><video class="vid" data-src="/videos/garage-up.mp4" poster="/videos/garage-up.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Garage Car</b><span>Drone e Reels</span></figcaption></figure>
  <figure class="t v s3 rv"><video class="vid" data-src="/videos/garage-tiggo.mp4" poster="/videos/garage-tiggo.jpg" muted loop playsinline preload="none" width="540" height="960" aria-hidden="true"></video><figcaption class="cap"><b>Garage Car</b><span>Lançamento</span></figcaption></figure>
 </section>
 
@@ -236,7 +242,8 @@ document.getElementById('y').textContent=new Date().getFullYear();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*80+'ms';io.observe(el)});
 const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;const p=v.play();p&&p.catch(()=>{})}else v.pause()}),{rootMargin:'200px 0px'});
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video.vid').forEach(v=>vo.observe(v));
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;if(rm){const b=document.querySelector('.hero .bg');b&&(b.removeAttribute('autoplay'),b.pause())}
+if(!rm)document.querySelectorAll('video.vid').forEach(v=>vo.observe(v));
 </script>
 </body>
 </html>
