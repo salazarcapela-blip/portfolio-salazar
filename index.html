@@ -80,6 +80,14 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.94)}
 .work.filtering .t.h{grid-column:span 2!important}
 .work.filtering .t.fill{aspect-ratio:9/16}
 .t .cap{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.lg{display:block;width:auto;object-fit:contain}
+.brand .lg{height:32px}.brand .lg.sq{height:44px}.brand .lg.va{height:36px}.brand .lg.hk{height:40px}
+.t .cap .lg{height:22px}.t .cap .lg.sq{height:34px}.t .cap .lg.va,.t .cap .lg.hk{height:28px}
+.fb .lg{height:18px;opacity:.8}.fb .lg.sq{height:26px}.fb .lg.va,.fb .lg.hk{height:22px}
+.fb.on .lg,.fb:hover .lg{opacity:1}
+.fb{padding:0 16px!important;border-color:var(--line)!important}.fb.on,.fb:hover{border-color:var(--txt)!important}
+.chip{background:transparent!important;color:var(--txt)!important;border:1px solid rgba(255,255,255,.55);font-weight:700}
+.fb .chip{border:0;padding:0;height:auto}
 .t .cap .bd,.fb .bd,.brand .bd{border-radius:6px;display:block;width:auto}
 .t .cap .bd{height:30px}
 .fb .bd{height:28px}
@@ -143,7 +151,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
  .meta span:first-child{display:none}
  .nav ul a{letter-spacing:1.5px;font-size:11px}
  .logos{padding:22px 0}
- .brand .bd{height:32px}.brand .chip{height:32px;font-size:12px}
+ .brand .lg{height:24px}.brand .lg.sq{height:34px}.brand .lg.va{height:27px}.brand .lg.hk{height:30px}.brand .chip{height:32px;font-size:12px}
  .brand img{height:24px}.brand img.sq{height:34px}.brand img.va{height:27px}.brand img.hk{height:30px}
  .logos:before,.logos:after{width:48px}
  h2{font-size:clamp(30px,9vw,48px);line-height:1}
@@ -203,37 +211,37 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 <!-- FAIXA DE LOGOS: logos brancos em /logos; a sequência se repete para o loop contínuo -->
 <section class="logos" aria-label="Marcas atendidas — clique para ver os trabalhos">
  <div class="track">
-  <button class="brand" data-brand="malwee" aria-label="Ver trabalhos Malwee"><img class="bd " src="/logos/cor/malwee.png" alt="Malwee" width="163" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="malweekids" aria-label="Ver trabalhos Malwee Kids"><img class="bd " src="/logos/cor/malweekids.png" alt="Malwee Kids" width="87" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="vale" aria-label="Ver trabalhos Vale"><img class="bd " src="/logos/cor/vale.png" alt="Vale" width="94" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="enfim" aria-label="Ver trabalhos Enfim"><img class="bd " src="/logos/cor/enfim.png" alt="Enfim" width="132" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="picpay" aria-label="Ver trabalhos PicPay"><img class="bd " src="/logos/cor/picpay.png" alt="PicPay" width="106" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="garage" aria-label="Ver trabalhos Garage Car"><img class="bd " src="/logos/cor/garagemcar.png" alt="Garage Car" width="49" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="hunker" aria-label="Ver trabalhos Hunker"><img class="bd " src="/logos/cor/hunker.png" alt="Hunker" width="76" height="44" loading="lazy"></button>
+  <button class="brand" data-brand="malwee" aria-label="Ver trabalhos Malwee"><img class="lg" src="/logos/orig/malwee.png" alt="Malwee" width="154" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="malweekids" aria-label="Ver trabalhos Malwee Kids"><img class="lg" src="/logos/orig/malweekids.png" alt="Malwee Kids" width="76" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="vale" aria-label="Ver trabalhos Vale"><img class="lg va" src="/logos/orig/vale.png" alt="Vale" width="94" height="36" loading="lazy"></button>
+  <button class="brand" data-brand="enfim" aria-label="Ver trabalhos Enfim"><img class="lg" src="/logos/orig/enfim.png" alt="Enfim" width="128" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="picpay" aria-label="Ver trabalhos PicPay"><img class="lg" src="/logos/orig/picpay.png" alt="PicPay" width="99" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="garage" aria-label="Ver trabalhos Garage Car"><img class="lg sq" src="/logos/orig/garagemcar.png" alt="Garage Car" width="47" height="44" loading="lazy"></button>
+  <button class="brand" data-brand="hunker" aria-label="Ver trabalhos Hunker"><img class="lg hk" src="/logos/orig/hunker.png" alt="Hunker" width="80" height="40" loading="lazy"></button>
   <button class="brand" data-brand="michel" aria-label="Ver trabalhos Michel Mueller"><span class="chip ">Michel Mueller</span></button>
-  <button class="brand" data-brand="malwee" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/malwee.png" alt="" width="163" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="malweekids" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/malweekids.png" alt="" width="87" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="vale" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/vale.png" alt="" width="94" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="enfim" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/enfim.png" alt="" width="132" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="picpay" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/picpay.png" alt="" width="106" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="garage" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/garagemcar.png" alt="" width="49" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="hunker" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/hunker.png" alt="" width="76" height="44" loading="lazy"></button>
+  <button class="brand" data-brand="malwee" tabindex="-1" aria-hidden="true"><img class="lg" src="/logos/orig/malwee.png" alt="" width="154" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="malweekids" tabindex="-1" aria-hidden="true"><img class="lg" src="/logos/orig/malweekids.png" alt="" width="76" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="vale" tabindex="-1" aria-hidden="true"><img class="lg va" src="/logos/orig/vale.png" alt="" width="94" height="36" loading="lazy"></button>
+  <button class="brand" data-brand="enfim" tabindex="-1" aria-hidden="true"><img class="lg" src="/logos/orig/enfim.png" alt="" width="128" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="picpay" tabindex="-1" aria-hidden="true"><img class="lg" src="/logos/orig/picpay.png" alt="" width="99" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="garage" tabindex="-1" aria-hidden="true"><img class="lg sq" src="/logos/orig/garagemcar.png" alt="" width="47" height="44" loading="lazy"></button>
+  <button class="brand" data-brand="hunker" tabindex="-1" aria-hidden="true"><img class="lg hk" src="/logos/orig/hunker.png" alt="" width="80" height="40" loading="lazy"></button>
   <button class="brand" data-brand="michel" tabindex="-1" aria-hidden="true"><span class="chip ">Michel Mueller</span></button>
-  <button class="brand" data-brand="malwee" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/malwee.png" alt="" width="163" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="malweekids" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/malweekids.png" alt="" width="87" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="vale" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/vale.png" alt="" width="94" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="enfim" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/enfim.png" alt="" width="132" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="picpay" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/picpay.png" alt="" width="106" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="garage" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/garagemcar.png" alt="" width="49" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="hunker" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/hunker.png" alt="" width="76" height="44" loading="lazy"></button>
+  <button class="brand" data-brand="malwee" tabindex="-1" aria-hidden="true"><img class="lg" src="/logos/orig/malwee.png" alt="" width="154" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="malweekids" tabindex="-1" aria-hidden="true"><img class="lg" src="/logos/orig/malweekids.png" alt="" width="76" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="vale" tabindex="-1" aria-hidden="true"><img class="lg va" src="/logos/orig/vale.png" alt="" width="94" height="36" loading="lazy"></button>
+  <button class="brand" data-brand="enfim" tabindex="-1" aria-hidden="true"><img class="lg" src="/logos/orig/enfim.png" alt="" width="128" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="picpay" tabindex="-1" aria-hidden="true"><img class="lg" src="/logos/orig/picpay.png" alt="" width="99" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="garage" tabindex="-1" aria-hidden="true"><img class="lg sq" src="/logos/orig/garagemcar.png" alt="" width="47" height="44" loading="lazy"></button>
+  <button class="brand" data-brand="hunker" tabindex="-1" aria-hidden="true"><img class="lg hk" src="/logos/orig/hunker.png" alt="" width="80" height="40" loading="lazy"></button>
   <button class="brand" data-brand="michel" tabindex="-1" aria-hidden="true"><span class="chip ">Michel Mueller</span></button>
-  <button class="brand" data-brand="malwee" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/malwee.png" alt="" width="163" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="malweekids" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/malweekids.png" alt="" width="87" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="vale" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/vale.png" alt="" width="94" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="enfim" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/enfim.png" alt="" width="132" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="picpay" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/picpay.png" alt="" width="106" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="garage" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/garagemcar.png" alt="" width="49" height="44" loading="lazy"></button>
-  <button class="brand" data-brand="hunker" tabindex="-1" aria-hidden="true"><img class="bd " src="/logos/cor/hunker.png" alt="" width="76" height="44" loading="lazy"></button>
+  <button class="brand" data-brand="malwee" tabindex="-1" aria-hidden="true"><img class="lg" src="/logos/orig/malwee.png" alt="" width="154" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="malweekids" tabindex="-1" aria-hidden="true"><img class="lg" src="/logos/orig/malweekids.png" alt="" width="76" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="vale" tabindex="-1" aria-hidden="true"><img class="lg va" src="/logos/orig/vale.png" alt="" width="94" height="36" loading="lazy"></button>
+  <button class="brand" data-brand="enfim" tabindex="-1" aria-hidden="true"><img class="lg" src="/logos/orig/enfim.png" alt="" width="128" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="picpay" tabindex="-1" aria-hidden="true"><img class="lg" src="/logos/orig/picpay.png" alt="" width="99" height="32" loading="lazy"></button>
+  <button class="brand" data-brand="garage" tabindex="-1" aria-hidden="true"><img class="lg sq" src="/logos/orig/garagemcar.png" alt="" width="47" height="44" loading="lazy"></button>
+  <button class="brand" data-brand="hunker" tabindex="-1" aria-hidden="true"><img class="lg hk" src="/logos/orig/hunker.png" alt="" width="80" height="40" loading="lazy"></button>
   <button class="brand" data-brand="michel" tabindex="-1" aria-hidden="true"><span class="chip ">Michel Mueller</span></button>
  </div>
 </section>
@@ -243,65 +251,77 @@ footer a{text-decoration:underline;text-underline-offset:3px}
   <span class="lbl">Trabalhos · filtrar por marca</span>
   <div class="fbs" role="group" aria-label="Filtrar por marca">
    <button class="fb on" data-brand="all">Todas</button>
-   <button class="fb" data-brand="malwee" aria-label="Filtrar Malwee"><img class="bd " src="/logos/cor/malwee.png" alt="Malwee" width="104" height="28" loading="lazy"></button>
-   <button class="fb" data-brand="malweekids" aria-label="Filtrar Malwee Kids"><img class="bd " src="/logos/cor/malweekids.png" alt="Malwee Kids" width="55" height="28" loading="lazy"></button>
-   <button class="fb" data-brand="vale" aria-label="Filtrar Vale"><img class="bd " src="/logos/cor/vale.png" alt="Vale" width="60" height="28" loading="lazy"></button>
-   <button class="fb" data-brand="enfim" aria-label="Filtrar Enfim"><img class="bd " src="/logos/cor/enfim.png" alt="Enfim" width="84" height="28" loading="lazy"></button>
-   <button class="fb" data-brand="picpay" aria-label="Filtrar PicPay"><img class="bd " src="/logos/cor/picpay.png" alt="PicPay" width="68" height="28" loading="lazy"></button>
-   <button class="fb" data-brand="garage" aria-label="Filtrar Garage Car"><img class="bd " src="/logos/cor/garagemcar.png" alt="Garage Car" width="31" height="28" loading="lazy"></button>
-   <button class="fb" data-brand="hunker" aria-label="Filtrar Hunker"><img class="bd " src="/logos/cor/hunker.png" alt="Hunker" width="48" height="28" loading="lazy"></button>
+   <button class="fb" data-brand="malwee" aria-label="Filtrar Malwee"><img class="lg" src="/logos/orig/malwee.png" alt="Malwee" width="87" height="18" loading="lazy"></button>
+   <button class="fb" data-brand="malweekids" aria-label="Filtrar Malwee Kids"><img class="lg" src="/logos/orig/malweekids.png" alt="Malwee Kids" width="43" height="18" loading="lazy"></button>
+   <button class="fb" data-brand="vale" aria-label="Filtrar Vale"><img class="lg va" src="/logos/orig/vale.png" alt="Vale" width="58" height="22" loading="lazy"></button>
+   <button class="fb" data-brand="enfim" aria-label="Filtrar Enfim"><img class="lg" src="/logos/orig/enfim.png" alt="Enfim" width="72" height="18" loading="lazy"></button>
+   <button class="fb" data-brand="picpay" aria-label="Filtrar PicPay"><img class="lg" src="/logos/orig/picpay.png" alt="PicPay" width="56" height="18" loading="lazy"></button>
+   <button class="fb" data-brand="garage" aria-label="Filtrar Garage Car"><img class="lg sq" src="/logos/orig/garagemcar.png" alt="Garage Car" width="28" height="26" loading="lazy"></button>
+   <button class="fb" data-brand="hunker" aria-label="Filtrar Hunker"><img class="lg hk" src="/logos/orig/hunker.png" alt="Hunker" width="44" height="22" loading="lazy"></button>
    <button class="fb" data-brand="michel" aria-label="Filtrar Michel Mueller"><span class="chip ">Michel Mueller</span></button>
+   <button class="fb" data-brand="ctk" aria-label="Filtrar CTK"><span class="chip">CTK</span></button>
+   <button class="fb" data-brand="mel" aria-label="Filtrar Projeto Mel"><span class="chip">Projeto Mel</span></button>
   </div>
  </div>
  <div class="cat" data-cat="fashion">
   <h3 class="cat-t px">Fashion film</h3>
   <div class="grid">
-  <figure class="t v s4 fill rv" data-brand="enfim"><video class="vid" data-src="/videos/enfim.mp4" poster="/videos/enfim.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/enfim.png" alt="Enfim" width="90" height="30" loading="lazy"><span>Fashion film</span></figcaption></figure>
-  <figure class="t h s8 rv" data-brand="malwee"><video class="vid" data-src="/videos/malwee-pais.mp4" poster="/videos/malwee-pais.jpg" muted loop playsinline preload="none" width="1920" height="1080" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/malwee.png" alt="Malwee" width="111" height="30" loading="lazy"><span>Campanha Dia dos Pais</span></figcaption></figure>
-  <figure class="t h s8 rv" data-brand="malwee"><video class="vid" data-src="/videos/malwee-maes.mp4" poster="/videos/malwee-maes.jpg" muted loop playsinline preload="none" width="1920" height="1080" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/malwee.png" alt="Malwee" width="111" height="30" loading="lazy"><span>Campanha Dia das Mães</span></figcaption></figure>
+  <figure class="t v s4 fill rv" data-brand="enfim"><video class="vid" data-src="/videos/enfim.mp4" poster="/videos/enfim.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="lg" src="/logos/orig/enfim.png" alt="Enfim" width="88" height="22" loading="lazy"><span>Fashion film</span></figcaption></figure>
+  <figure class="t h s8 rv" data-brand="malwee"><video class="vid" data-src="/videos/malwee-pais.mp4" poster="/videos/malwee-pais.jpg" muted loop playsinline preload="none" width="1920" height="1080" aria-hidden="true"></video><figcaption class="cap"><img class="lg" src="/logos/orig/malwee.png" alt="Malwee" width="106" height="22" loading="lazy"><span>Campanha Dia dos Pais</span></figcaption></figure>
+  <figure class="t h s8 rv" data-brand="malwee"><video class="vid" data-src="/videos/malwee-maes.mp4" poster="/videos/malwee-maes.jpg" muted loop playsinline preload="none" width="1920" height="1080" aria-hidden="true"></video><figcaption class="cap"><img class="lg" src="/logos/orig/malwee.png" alt="Malwee" width="106" height="22" loading="lazy"><span>Campanha Dia das Mães</span></figcaption></figure>
   </div>
  </div>
  <div class="cat" data-cat="institucional">
   <h3 class="cat-t px">Vídeo institucional e redes</h3>
   <div class="grid">
-  <figure class="t h s6 rv" data-brand="malwee"><video class="vid" data-src="/videos/grupo-malwee.mp4" poster="/videos/grupo-malwee.jpg" muted loop playsinline preload="none" width="1920" height="1080" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/malwee.png" alt="Malwee" width="111" height="30" loading="lazy"><span>Filme institucional</span></figcaption></figure>
-  <figure class="t h s6 rv" data-brand="malwee"><video class="vid" data-src="/videos/malwee-58.mp4" poster="/videos/malwee-58.jpg" muted loop playsinline preload="none" width="1920" height="1080" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/malwee.png" alt="Malwee" width="111" height="30" loading="lazy"><span>Grupo Malwee 58 anos</span></figcaption></figure>
-  <figure class="t v s3 rv" data-brand="picpay"><video class="vid" data-src="/videos/picpay.mp4" poster="/videos/picpay.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/picpay.png" alt="PicPay" width="72" height="30" loading="lazy"><span>Campanha para TikTok</span></figcaption></figure>
+  <figure class="t h s12 rv" data-brand="malwee"><video class="vid" data-src="/videos/malwee-58.mp4" poster="/videos/malwee-58.jpg" muted loop playsinline preload="none" width="1920" height="1080" aria-hidden="true"></video><figcaption class="cap"><img class="lg" src="/logos/orig/malwee.png" alt="Malwee" width="106" height="22" loading="lazy"><span>Grupo Malwee 58 anos</span></figcaption></figure>
+  <figure class="t v s3 rv" data-brand="picpay"><video class="vid" data-src="/videos/picpay.mp4" poster="/videos/picpay.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="lg" src="/logos/orig/picpay.png" alt="PicPay" width="68" height="22" loading="lazy"><span>Campanha para TikTok</span></figcaption></figure>
   <figure class="t v s3 rv" data-brand="michel"><video class="vid" data-src="/videos/michel.mp4" poster="/videos/michel.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><span class="chip ">Michel Mueller</span><span>Posicionamento de autoridade</span></figcaption></figure>
-  <figure class="t v s3 rv" data-brand="hunker"><video class="vid" data-src="/videos/hunker-bia.mp4" poster="/videos/hunker-bia.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/hunker.png" alt="Hunker" width="52" height="30" loading="lazy"><span>Institucional da barbearia</span></figcaption></figure>
-  <figure class="t v s3 rv" data-brand="hunker"><video class="vid" data-src="/videos/hunker-pomerode.mp4" poster="/videos/hunker-pomerode.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/hunker.png" alt="Hunker" width="52" height="30" loading="lazy"><span>Reels unidade Pomerode</span></figcaption></figure>
+  <figure class="t v s3 rv" data-brand="hunker"><video class="vid" data-src="/videos/hunker-bia.mp4" poster="/videos/hunker-bia.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="lg hk" src="/logos/orig/hunker.png" alt="Hunker" width="56" height="28" loading="lazy"><span>Institucional da barbearia</span></figcaption></figure>
+  <figure class="t v s3 rv" data-brand="hunker"><video class="vid" data-src="/videos/hunker-viral.mp4" poster="/videos/hunker-viral.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="lg hk" src="/logos/orig/hunker.png" alt="Hunker" width="56" height="28" loading="lazy"><span>Reels viral</span></figcaption></figure>
   </div>
  </div>
  <div class="cat" data-cat="motion">
   <h3 class="cat-t px">Motion design</h3>
   <div class="grid">
-  <figure class="t v s4 full rv" data-brand="malweekids"><video class="vid" data-src="/videos/kids-verao.mp4" poster="/videos/kids-verao.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/malweekids.png" alt="Malwee Kids" width="59" height="30" loading="lazy"><span>Motion Alto Verão · TV das franquias</span></figcaption></figure>
-  <figure class="t v s4 full rv" data-brand="malweekids"><video class="vid" data-src="/videos/kids-inauguracao.mp4" poster="/videos/kids-inauguracao.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/malweekids.png" alt="Malwee Kids" width="59" height="30" loading="lazy"><span>Motion inauguração · TV das franquias</span></figcaption></figure>
-  <figure class="t v s4 full rv" data-brand="malweekids"><video class="vid" data-src="/videos/kids-natal.mp4" poster="/videos/kids-natal.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/malweekids.png" alt="Malwee Kids" width="59" height="30" loading="lazy"><span>Motion Natal do Abraço · TV das franquias</span></figcaption></figure>
+  <figure class="t v s4 rv" data-brand="malweekids"><video class="vid" data-src="/videos/kids-verao.mp4" poster="/videos/kids-verao.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="lg" src="/logos/orig/malweekids.png" alt="Malwee Kids" width="52" height="22" loading="lazy"><span>Motion Alto Verão · TV das franquias</span></figcaption></figure>
+  <figure class="t v s4 rv" data-brand="malweekids"><video class="vid" data-src="/videos/kids-inauguracao.mp4" poster="/videos/kids-inauguracao.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="lg" src="/logos/orig/malweekids.png" alt="Malwee Kids" width="52" height="22" loading="lazy"><span>Motion inauguração · TV das franquias</span></figcaption></figure>
+  <figure class="t v s4 rv" data-brand="malweekids"><video class="vid" data-src="/videos/kids-natal.mp4" poster="/videos/kids-natal.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="lg" src="/logos/orig/malweekids.png" alt="Malwee Kids" width="52" height="22" loading="lazy"><span>Motion Natal do Abraço · TV das franquias</span></figcaption></figure>
   </div>
  </div>
  <div class="cat" data-cat="automotivo">
   <h3 class="cat-t px">Automotivo</h3>
   <div class="grid">
-  <figure class="t v s3 rv" data-brand="garage"><video class="vid" data-src="/videos/garage-tr4.mp4" poster="/videos/garage-tr4.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/garagemcar.png" alt="Garage Car" width="33" height="30" loading="lazy"><span>Pajero TR4</span></figcaption></figure>
-  <figure class="t v s3 rv" data-brand="garage"><video class="vid" data-src="/videos/garage-up.mp4" poster="/videos/garage-up.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/garagemcar.png" alt="Garage Car" width="33" height="30" loading="lazy"><span>VW Up TSI</span></figcaption></figure>
-  <figure class="t v s3 rv" data-brand="garage"><video class="vid" data-src="/videos/garage-tiggo.mp4" poster="/videos/garage-tiggo.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/garagemcar.png" alt="Garage Car" width="33" height="30" loading="lazy"><span>Chery Tiggo 8</span></figcaption></figure>
-  <figure class="t v s3 rv" data-brand="hunker"><video class="vid" data-src="/videos/hunker-porsche.mp4" poster="/videos/hunker-porsche.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="bd " src="/logos/cor/hunker.png" alt="Hunker" width="52" height="30" loading="lazy"><span>Porsche na Hunker</span></figcaption></figure>
+  <figure class="t v s3 rv" data-brand="garage"><video class="vid" data-src="/videos/garage-tr4.mp4" poster="/videos/garage-tr4.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="lg sq" src="/logos/orig/garagemcar.png" alt="Garage Car" width="36" height="34" loading="lazy"><span>Pajero TR4</span></figcaption></figure>
+  <figure class="t v s3 rv" data-brand="garage"><video class="vid" data-src="/videos/garage-up.mp4" poster="/videos/garage-up.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="lg sq" src="/logos/orig/garagemcar.png" alt="Garage Car" width="36" height="34" loading="lazy"><span>VW Up TSI</span></figcaption></figure>
+  <figure class="t v s3 rv" data-brand="garage"><video class="vid" data-src="/videos/garage-tiggo.mp4" poster="/videos/garage-tiggo.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="lg sq" src="/logos/orig/garagemcar.png" alt="Garage Car" width="36" height="34" loading="lazy"><span>Chery Tiggo 8</span></figcaption></figure>
+  <figure class="t v s3 rv" data-brand="hunker"><video class="vid" data-src="/videos/hunker-porsche.mp4" poster="/videos/hunker-porsche.jpg" muted loop playsinline preload="none" width="1080" height="1920" aria-hidden="true"></video><figcaption class="cap"><img class="lg hk" src="/logos/orig/hunker.png" alt="Hunker" width="56" height="28" loading="lazy"><span>Porsche na Hunker</span></figcaption></figure>
   </div>
  </div>
  <div class="cat" data-cat="fotografia">
   <h3 class="cat-t px">Fotografia</h3>
   <div class="grid">
   <figure class="t h s12 rv" data-brand="michel"><img src="/fotos/michel-foto.jpg" alt="Retrato de Michel Mueller de camisa polo azul em estúdio com luzes circulares" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><span class="chip ">Michel Mueller</span><span>Retrato corporativo</span></figcaption></figure>
-  <figure class="t h s6 rv" data-brand="vale"><img src="/fotos/vale-mina.jpg" alt="Vista aérea de mina a céu aberto da Vale, fotografada de helicóptero" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><img class="bd " src="/logos/cor/vale.png" alt="Vale" width="64" height="30" loading="lazy"><span>Aérea de helicóptero</span></figcaption></figure>
-  <figure class="t h s6 rv" data-brand="vale"><img src="/fotos/vale-lagoa.jpg" alt="Vista aérea de lagoa turquesa em área de mineração da Vale" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><img class="bd " src="/logos/cor/vale.png" alt="Vale" width="64" height="30" loading="lazy"><span>Aérea de helicóptero</span></figcaption></figure>
-  <figure class="t v s3 rv" data-brand="vale"><img src="/fotos/vale-retrato1.jpg" alt="Colaborador da Vale sorrindo com capacete e colete laranja" loading="lazy" decoding="async" width="1080" height="1920"><figcaption class="cap"><img class="bd " src="/logos/cor/vale.png" alt="Vale" width="64" height="30" loading="lazy"><span>Retrato de colaborador</span></figcaption></figure>
-  <figure class="t v s3 rv" data-brand="vale"><img src="/fotos/vale-retrato2.jpg" alt="Colaboradora da Vale com capacete apoiada no guarda-corpo" loading="lazy" decoding="async" width="1080" height="1920"><figcaption class="cap"><img class="bd " src="/logos/cor/vale.png" alt="Vale" width="64" height="30" loading="lazy"><span>Retrato de colaboradora</span></figcaption></figure>
-  <figure class="t v s3 rv" data-brand="vale"><img src="/fotos/vale-retrato3.jpg" alt="Colaboradora da Vale em galpão industrial" loading="lazy" decoding="async" width="1080" height="1920"><figcaption class="cap"><img class="bd " src="/logos/cor/vale.png" alt="Vale" width="64" height="30" loading="lazy"><span>Retrato de colaboradora</span></figcaption></figure>
-  <figure class="t v s3 rv" data-brand="vale"><img src="/fotos/vale-retrato4.jpg" alt="Colaborador da Vale de uniforme laranja segurando o capacete" loading="lazy" decoding="async" width="1080" height="1920"><figcaption class="cap"><img class="bd " src="/logos/cor/vale.png" alt="Vale" width="64" height="30" loading="lazy"><span>Retrato de colaborador</span></figcaption></figure>
-  <figure class="t v s4 rv" data-brand="hunker"><img src="/fotos/hunker-foto1.jpg" alt="Barbeiro da Hunker atendendo cliente sorridente" loading="lazy" decoding="async" width="1080" height="1920"><figcaption class="cap"><img class="bd " src="/logos/cor/hunker.png" alt="Hunker" width="52" height="30" loading="lazy"><span>Fotografia de ambiente</span></figcaption></figure>
-  <figure class="t v s4 rv" data-brand="hunker"><img src="/fotos/hunker-foto2.jpg" alt="Barbeiro fazendo barba com toalha quente na Hunker" loading="lazy" decoding="async" width="1080" height="1920"><figcaption class="cap"><img class="bd " src="/logos/cor/hunker.png" alt="Hunker" width="52" height="30" loading="lazy"><span>Fotografia de serviço</span></figcaption></figure>
-  <figure class="t v s4 rv" data-brand="hunker"><img src="/fotos/hunker-foto3.jpg" alt="Barbeiro da Hunker finalizando corte de cliente" loading="lazy" decoding="async" width="1080" height="1920"><figcaption class="cap"><img class="bd " src="/logos/cor/hunker.png" alt="Hunker" width="52" height="30" loading="lazy"><span>Fotografia de equipe</span></figcaption></figure>
+  <figure class="t h s6 rv" data-brand="vale"><img src="/fotos/vale-mina.jpg" alt="Vista aérea de mina a céu aberto da Vale, fotografada de helicóptero" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><img class="lg va" src="/logos/orig/vale.png" alt="Vale" width="73" height="28" loading="lazy"><span>Aérea de helicóptero</span></figcaption></figure>
+  <figure class="t h s6 rv" data-brand="vale"><img src="/fotos/vale-lagoa.jpg" alt="Vista aérea de lagoa turquesa em área de mineração da Vale" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><img class="lg va" src="/logos/orig/vale.png" alt="Vale" width="73" height="28" loading="lazy"><span>Aérea de helicóptero</span></figcaption></figure>
+  <figure class="t v s3 rv" data-brand="vale"><img src="/fotos/vale-retrato1.jpg" alt="Colaborador da Vale sorrindo com capacete e colete laranja" loading="lazy" decoding="async" width="1080" height="1920"><figcaption class="cap"><img class="lg va" src="/logos/orig/vale.png" alt="Vale" width="73" height="28" loading="lazy"><span>Retrato de colaborador</span></figcaption></figure>
+  <figure class="t v s3 rv" data-brand="vale"><img src="/fotos/vale-retrato2.jpg" alt="Colaboradora da Vale com capacete apoiada no guarda-corpo" loading="lazy" decoding="async" width="1080" height="1920"><figcaption class="cap"><img class="lg va" src="/logos/orig/vale.png" alt="Vale" width="73" height="28" loading="lazy"><span>Retrato de colaboradora</span></figcaption></figure>
+  <figure class="t v s3 rv" data-brand="vale"><img src="/fotos/vale-retrato3.jpg" alt="Colaboradora da Vale em galpão industrial" loading="lazy" decoding="async" width="1080" height="1920"><figcaption class="cap"><img class="lg va" src="/logos/orig/vale.png" alt="Vale" width="73" height="28" loading="lazy"><span>Retrato de colaboradora</span></figcaption></figure>
+  <figure class="t v s3 rv" data-brand="vale"><img src="/fotos/vale-retrato4.jpg" alt="Colaborador da Vale de uniforme laranja segurando o capacete" loading="lazy" decoding="async" width="1080" height="1920"><figcaption class="cap"><img class="lg va" src="/logos/orig/vale.png" alt="Vale" width="73" height="28" loading="lazy"><span>Retrato de colaborador</span></figcaption></figure>
+  <figure class="t h s6 rv" data-brand="vale"><img src="/fotos/vale-porto.jpg" alt="Vista aérea de píer e área portuária da Vale à beira-mar" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><img class="lg va" src="/logos/orig/vale.png" alt="Vale" width="73" height="28" loading="lazy"><span>Aérea de helicóptero</span></figcaption></figure>
+  <figure class="t h s6 rv" data-brand="vale"><img src="/fotos/vale-inclusao.jpg" alt="Colaboradores da Vale se cumprimentando, um deles em cadeira de rodas" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><img class="lg va" src="/logos/orig/vale.png" alt="Vale" width="73" height="28" loading="lazy"><span>Inclusão e diversidade</span></figcaption></figure>
+  <figure class="t h s6 rv" data-brand="vale"><img src="/fotos/vale-viveiro.jpg" alt="Colaborador da Vale segurando muda em viveiro" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><img class="lg va" src="/logos/orig/vale.png" alt="Vale" width="73" height="28" loading="lazy"><span>Viveiro de mudas</span></figcaption></figure>
+  <figure class="t h s6 rv" data-brand="vale"><img src="/fotos/vale-rega.jpg" alt="Colaborador da Vale regando mudas em viveiro" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><img class="lg va" src="/logos/orig/vale.png" alt="Vale" width="73" height="28" loading="lazy"><span>Sustentabilidade</span></figcaption></figure>
+  <figure class="t v s4 rv" data-brand="hunker"><img src="/fotos/hunker-foto1.jpg" alt="Barbeiro da Hunker atendendo cliente sorridente" loading="lazy" decoding="async" width="1080" height="1920"><figcaption class="cap"><img class="lg hk" src="/logos/orig/hunker.png" alt="Hunker" width="56" height="28" loading="lazy"><span>Fotografia de ambiente</span></figcaption></figure>
+  <figure class="t v s4 rv" data-brand="hunker"><img src="/fotos/hunker-foto2.jpg" alt="Barbeiro fazendo barba com toalha quente na Hunker" loading="lazy" decoding="async" width="1080" height="1920"><figcaption class="cap"><img class="lg hk" src="/logos/orig/hunker.png" alt="Hunker" width="56" height="28" loading="lazy"><span>Fotografia de serviço</span></figcaption></figure>
+  <figure class="t v s4 rv" data-brand="hunker"><img src="/fotos/hunker-foto3.jpg" alt="Barbeiro da Hunker finalizando corte de cliente" loading="lazy" decoding="async" width="1080" height="1920"><figcaption class="cap"><img class="lg hk" src="/logos/orig/hunker.png" alt="Hunker" width="56" height="28" loading="lazy"><span>Fotografia de equipe</span></figcaption></figure>
+  <figure class="t h s6 rv" data-brand="ctk"><img src="/fotos/ctk-1.jpg" alt="Atleta disparando pistola em prova do campeonato nacional de tiro" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><span class="chip">CTK</span><span>Campeonato Nacional de Tiro</span></figcaption></figure>
+  <figure class="t h s6 rv" data-brand="ctk"><img src="/fotos/ctk-2.jpg" alt="Atleta mirando carabina em prova de tiro esportivo" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><span class="chip">CTK</span><span>Campeonato Nacional de Tiro</span></figcaption></figure>
+  <figure class="t h s6 rv" data-brand="ctk"><img src="/fotos/ctk-3.jpg" alt="Atleta de camisa azul em prova de tiro com carabina" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><span class="chip">CTK</span><span>Campeonato Nacional de Tiro</span></figcaption></figure>
+  <figure class="t h s6 rv" data-brand="ctk"><img src="/fotos/ctk-4.jpg" alt="Atleta de boné em prova de tiro esportivo" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><span class="chip">CTK</span><span>Campeonato Nacional de Tiro</span></figcaption></figure>
+  <figure class="t h s4 rv" data-brand="mel"><img src="/fotos/mel-colmeia.jpg" alt="Menina sentada ao lado de colmeia de madeira ao entardecer" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><span class="chip">Projeto Mel</span><span>Fotografia de produto e história</span></figcaption></figure>
+  <figure class="t h s4 rv" data-brand="mel"><img src="/fotos/mel-produtos.jpg" alt="Produtos de mel e própolis sobre mesa com folhagem" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><span class="chip">Projeto Mel</span><span>Fotografia de produto</span></figcaption></figure>
+  <figure class="t h s4 rv" data-brand="mel"><img src="/fotos/mel-abelhas.jpg" alt="Abelhas em detalhe sobre a colmeia" loading="lazy" decoding="async" width="1920" height="1080"><figcaption class="cap"><span class="chip">Projeto Mel</span><span>Macro</span></figcaption></figure>
   </div>
  </div>
 </section>
@@ -311,7 +331,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
  <div class="rv">
   <div class="lbl">Sobre</div>
   <h2><span class="th">Prazer,</span><span class="bd">Jeferson Salazar.</span></h2>
-  <p>Sou fotógrafo, videomaker, editor e piloto de drone. Desde 2016 conto histórias com imagem: campanhas de moda para o Grupo Malwee, fotografia corporativa para a Vale e o documentário <strong>Bordadeiras de Serra Pelada</strong>, que foi parar no cinema.</p>
+  <p>Sou fotógrafo, videomaker, editor e piloto de drone. Desde 2016 conto histórias com imagem: campanhas de moda para o Grupo Malwee, fotografia corporativa para a Vale, conteúdo automotivo e Reels para as redes sociais.</p>
   <p>Hoje atendo marcas de Santa Catarina com o cuidado de uma grande produção e a proximidade de quem está do seu lado. Você já tem um negócio pra tocar. <strong>Deixa a imagem comigo.</strong></p>
   <ul class="facts"><li><b>2016</b><span>no audiovisual</span></li><li><b>Foto · Vídeo · Drone</b><span>captação e edição</span></li><li><b>Jaraguá do Sul</b><span>atendo toda a região</span></li></ul>
  </div>
